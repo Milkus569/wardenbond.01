@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "wardenbond",
+  "version": "1.0.0",
+  "name": "Warden Bond",
+  "description": "Приручение Вардена: доверие, уровни и новое поведение",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.wardenbond.WardenBond"] },
+  "mixins": ["wardenbond.mixins.json"],
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
